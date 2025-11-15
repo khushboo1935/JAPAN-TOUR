@@ -1,0 +1,677 @@
+*{
+  font-family: 'Poppins', sans-serif;
+}
+body{
+    background: url('https://www.ipsos.com/sites/default/files/ct/flex_pages/2022-12/ipsos-almanac-japan-thumb.jpg') 
+    no-repeat center center/cover;
+    height: 100vh;
+    color: white;
+    flex-wrap: wrap;
+    position: relative;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  padding: 20px 40px;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+header a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+.header-right a {
+  margin-right: 10px;
+  margin-bottom: 0px 10px;
+}
+/* .nav-toggle{
+  display: none;
+} */
+.book-btn{
+    color: rgb(19, 18, 18);
+    border: white;
+    opacity: 0.5;
+    font-weight: 700;
+    padding: 6px 18px;
+    border-radius: 15px;
+    cursor: pointer;
+    
+}
+.hero{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+}
+.main-content {
+    position: relative;
+    z-index: 2;
+    height: 82.3vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.cards01 {
+    display: flex;
+    gap: 20px;
+    bottom: 1px;
+    margin-top: 430px;
+    margin-right: 380px;
+}
+ .card01 {
+    width: 120px;
+    height: 200px;
+    background-size: cover;
+    background-position: bottom;
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ;
+}
+.card01:hover {
+    transform: scale(1.05);
+}
+ .card01::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+.card01 p {
+    position: absolute;
+    bottom: -13px;
+    left: 10px;
+    right: 10px;
+    text-align: left;
+    font-size: 18px;
+    z-index: 2;
+    }
+.book-button {
+    margin-top: 500px;
+    background: whitesmoke;
+    border: none;
+    margin-left: -16px;
+    padding: 7px 75px;
+    border-radius: 1px;
+    font-size: 18px;
+    color: black;
+    font-weight: 500;
+    cursor: pointer;
+    }
+
+.book-button:hover {
+    background: white;
+}
+.about {
+  margin: -7.3px;
+  margin-left: -9px;
+  margin-top: 120px;
+  margin-bottom: -140px;
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+.about-tour {
+  
+  display: flex;
+  margin: 20px;
+  justify-content: space-between;
+  width: 80%;
+  max-width: 1000px;
+}
+.text-section {
+  width: 60%;
+}
+.text-section h2 {
+  font-size: 28px;
+  display: flex;
+  margin-left: 280px;
+  align-items: center;
+  justify-content: center;
+}
+.text-section p {
+  line-height: 1.6;
+  font-size: 15px;
+  margin-bottom: 270px;
+}
+.highlight {
+  color: yellow;
+  font-weight: 600;
+}
+.small-text {
+  font-size: 14px;
+  opacity: 0.9;
+}
+.timeline-item {
+  position: relative;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.timeline-item .line1 {
+  position: absolute;
+  top: 70px;
+  left: 40%;
+  width: 2px;
+  height: 50%;
+  background: white;
+}
+.timeline-item .line2 {
+  position: absolute;
+  top: 30px;
+  left: 40%;
+  width: 2px;
+  height: 55%;
+  background: white;
+}
+.timeline-item .line3 {
+  position: absolute;
+  top: 15px;
+  left: 40%;
+  width: 2px;
+  height: 60%;
+  background: white;
+}
+.timeline-item img {
+  object-fit: cover;
+  padding: 1px;
+  margin-bottom: 3px;
+}
+.image01{
+  width: 120px;
+  height: 80px;
+  margin-right: -150px;
+  margin-top: 70px;
+}
+.image02{
+  width: 140px;
+  height: 90px;
+  border-radius: 2px;
+  margin-bottom: 40px;
+  margin-left: -110px;
+  display: block;
+}
+.image03{
+  width: 120px;
+  height: 80px;
+  margin-top: -29px;
+  border-radius: 5px;
+  margin-left:-30px;
+  display: block;
+}
+.image04{
+  margin-right: -370px;
+  margin-top: -20px;
+  display: block;
+  margin-left: 240px;
+  width: 120px;
+  height: 80px;
+}
+.image05{
+  width: 120px;
+  height: 80px;
+  border-radius: 3px;
+  margin-top: -45px;
+  /* display: block; */
+  margin-left: 160px;
+  margin-right: 20px;
+}
+.image06{
+  width: 130px;
+  height: 90px;
+  margin-left: -270px;
+  margin-bottom: -40px;
+}
+.strong01{
+  margin-left: 30px;
+}
+.strong02{
+  margin-top:-40px;
+  right: 30px;
+}
+.strong03{
+  margin-left: 30px;
+}
+
+.whats{
+  background:  linear-gradient(rgb(15, 15, 15), rgba(176, 176, 177, 0)), url(https://www.travelandtourworld.com/wp-content/uploads/2025/05/freepik__the-style-is-candid-ima-2025-05-31T130246604.jpg)no-repeat center/cover;
+  height: 150vh; 
+  margin-top: -20px;
+  margin-left: -8px;
+  margin-right: -5px;
+}
+.title{
+   text-align: center;
+  font-size: 32px;
+  margin-top: 20px;
+  letter-spacing: 2px;
+}
+.cards02 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.card02 {
+  background: rgba(46, 43, 43, 0.1);
+  border: 1px solid white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 150px;
+  height: 90px;
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+.card02 i {
+  font-size: 18px;
+  color: rgb(255, 179, 0);
+}
+.card02 h3 {
+  font-size: 15px;
+  margin-bottom: -5px;
+  color: white;
+}
+.card02 p {
+ 
+  font-size: 12px;
+  color: white;
+}
+.contact-box {
+  background: rgba(27, 23, 23, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  width: 50vh;
+  height: 400px;
+  backdrop-filter: blur(8px);
+  margin: 40px auto;
+  margin-left: 50px;
+  text-align: left;
+}
+.contact-box h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: 100;
+}
+.contact-box p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid white;
+  margin-bottom: 15px;
+  color: white;
+  padding: 8px;
+  font-size: 14px;
+}
+.contact-box button {
+  width: 100%;
+  padding: 10px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+}
+.check {
+  font-size: 12px;
+  color: rgb(243, 243, 243);
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  padding: 20px 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+footer a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+.footer-right a {
+  margin-right: 10px;
+  margin-bottom: 0px 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ------------------------- */
+/* RESPONSIVE FOR 360px */
+/* ------------------------- */
+@media (max-width: 360px) {
+
+  body {
+    background: url('./7f2d96104ffadeaaef28267d686d0459.jpg');
+    height: auto;
+    background-repeat: no-repeat;
+  }
+
+  header {
+    padding: 10px 15px;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  header a {
+    font-size: 12px;
+    margin: 0 5px;
+  }
+
+  .book-btn {
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+
+  /* HERO */
+  .main-content {
+    height: auto;
+    padding: 20px;
+    margin-top: 60px;
+  }
+
+  /* Card row 01 */
+  .cards01 {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 40px auto 0 auto;
+    justify-content: center;
+  }
+
+  .card01 {
+    width: 90px;
+    height: 150px;
+  }
+
+  .card01 p {
+    font-size: 14px;
+    bottom: -10px;
+  }
+
+  .book-button {
+    margin: 20px auto;
+    padding: 10px 40px;
+    font-size: 16px;
+  }
+
+  /* ABOUT SECTION */
+  .about {
+   
+    flex-direction: column;
+    height: 110vh;
+  }
+
+  .about-tour {
+    flex-direction:row;
+    width: 100%; 
+  }
+ }
+  .text-section {
+    width: 100%;
+    text-align: center;
+  }
+
+  .text-section h2 {
+    margin: 0 auto 15px auto;
+    font-size: 22px;
+  }
+
+  .text-section p {
+    margin-bottom: 30px;
+    font-size: 13px;
+  }
+
+  /* Timeline images centering */
+  .image01, .image02, .image03,
+  .image04, .image05, .image06 {
+    margin: 10px auto !important;
+    display: block;
+    width: 90px;
+    height: 60px;
+  }
+
+  .timeline-item .line1,
+  .timeline-item .line2,
+  .timeline-item .line3 {
+    display: none;   /* hide lines on small screens */
+  }
+
+  /* WHATS SECTION */
+  .whats {
+    height: auto;
+    padding-bottom: 50px;
+  }
+
+  .title {
+    font-size: 22px;
+    margin-top: 30px;
+  }
+
+  .cards02 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .card02 {
+    width: 220px;
+    height: auto;
+    padding: 15px;
+  }
+
+  /* CONTACT BOX */
+  .contact-box {
+    width: 90%;
+    margin: 20px auto;
+    height: auto;
+    padding: 15px;
+  }
+
+  .contact-box h2 {
+    font-size: 18px;
+  }
+
+  .contact-box input,
+  .contact-box textarea {
+    font-size: 13px;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 15px 15px;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  footer a {
+    font-size: 12px;
+  }
+
+
+
+
+
+
+  
+
+
+
+  /* ------------------------- */
+/* RESPONSIVE FOR 768px */
+/* ------------------------- */
+@media (max-width: 768px) {
+
+  body {
+    background: url('https://www.ipsos.com/sites/default/files/ct/flex_pages/2022-12/ipsos-almanac-japan-thumb.jpg');
+    height: 110vh;
+  
+   background-position: center;
+  }
+
+  /* HEADER */
+  header {
+    padding: 15px 25px;
+  }
+
+  header a {
+    font-size: 13px;
+    margin: 0 8px;
+  }
+
+  .book-btn {
+    padding: 6px 16px;
+    font-size: 13px;
+  }
+
+  /* HERO SECTION */
+  .main-content {
+    height: 60vh;
+    margin-top: 50px;
+    padding: 20px;
+  }
+
+  .cards01 {
+    gap: 15px;
+    margin-top: 200px;
+    margin-right: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .card01 {
+    width: 110px;
+    height: 180px;
+  }
+   .second {
+    display: flex;
+   }
+  .card01 p {
+    font-size: 16px;
+  }
+
+  .book-button {
+    margin-top: 500px;
+    padding: 10px 60px;
+    font-size: 17px;
+  }
+
+  /* ABOUT SECTION */
+  .about {
+    height: 120vh;
+    padding-bottom: 100px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-tour {
+    width: 90%;
+    margin: auto;
+    flex-direction: column;
+  }
+  .content{
+    display:flex;
+  }
+  .second{
+    display:flex;
+  }
+  .text-section {
+    width: 100%;
+  }
+
+  .text-section h2 {
+    margin-left: 0;
+    font-size: 26px;
+  }
+
+  .text-section p {
+    margin-bottom: 40px;
+    font-size: 14px;
+  }
+
+  /* TIMELINE IMAGES */
+  .image01, .image02, .image03,
+  .image04, .image05, .image06 {
+    margin: 15px auto !important;
+  }
+
+  .timeline-item .line1,
+  .timeline-item .line2,
+  .timeline-item .line3 {
+    left: 50%;
+  }
+
+  /* WHATS SECTION */
+  .whats {
+    height: auto;
+    padding-bottom: 50px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .cards02 {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .card02 {
+    width: 180px;
+  }
+
+  /* CONTACT BOX */
+  .contact-box {
+    width: 80%;
+    height: auto;
+    margin: 40px auto;
+  }
+
+  .contact-box h2 {
+    font-size: 20px;
+  }
+
+  /* FOOTER */
+  footer {
+    padding: 15px 20px;
+    text-align: center;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  footer a {
+    font-size: 13px;
+  }
+}
+
+
